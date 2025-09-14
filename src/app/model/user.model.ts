@@ -6,4 +6,5 @@ export class User{
     username : any ;
     password : string | undefined;
     confirmpassword :string | undefined;
+    role : string | undefined;
 }

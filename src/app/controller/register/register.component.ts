@@ -17,8 +17,6 @@ export class RegisterComponent implements OnInit {
 // password: any;
 // confirmpassword: any;
 
-
-
   constructor(private userService : UserService, private router : Router) { }
 
   ngOnInit(): void {
@@ -35,9 +33,7 @@ export class RegisterComponent implements OnInit {
     });
 
     //alert("Registration Successfull");
-    this.router.navigate(['login']);
-
-    
+    this.router.navigate(['login']);   
 }
 
 }
