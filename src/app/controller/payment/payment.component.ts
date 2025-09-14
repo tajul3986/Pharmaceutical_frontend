@@ -74,14 +74,6 @@ export class PaymentComponent implements OnInit {
 
     const deliveryData = JSON.parse(localStorage.getItem('deliveryInfo') || '{}');
 
-    // const cartItems = this.cartService.getCartItems().map((item: any) => {
-    // return {          //send without id
-    //   product: item.product, 
-    //   quantity: item.quantity,
-    //   price: item.price
-    // };
-    // });
-
     const order: Order = {
       orderCode: this.generateRandomCode(),
       date: new Date(),
